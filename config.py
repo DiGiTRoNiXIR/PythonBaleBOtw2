@@ -1,5 +1,5 @@
 # config.py
-BOT_TOKEN ="958174287:PxUwZn6lzxVO_vV4fUfKITxNVTgGy4Oxu7o"
+BOT_TOKEN =""
 ADMIN_ID = 1199251659 # آیدی عددی ادمین
 
 # تنظیمات مدل (مثل کد قبلی شما)
